@@ -1,0 +1,24 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.cache
+*.db
+
+# Launch settings
+Properties/launchSettings.json
+
+# Auto-generated files
+*.g.*
+*.generated.*
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.temp
