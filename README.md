@@ -1,4 +1,4 @@
-# API De gestión de Empleados - .NET 10.0 / SQL Server
+# API De gestiÃ³n de Empleados - .NET 10.0 / SQL Server
 
 Este proyecto es una API RESTful desarrollada en .NET 10.0 que permite gestionar empleados en una base de datos SQL Server. La API proporciona funcionalidades para crear, leer, actualizar y eliminar registros de empleados.
 
@@ -14,19 +14,18 @@ Este proyecto es una API RESTful desarrollada en .NET 10.0 que permite gestionar
 - C#
 - REST
 
-##Antes de ejecutar el proyecto, asegúrate de tener instalado:
+##Antes de ejecutar el proyecto, asegÃºrate de tener instalado:
 
 - .NET SDK 10
 - SQL Server (Express, Developer o LocalDB)
 - Visual Studio 2022 o superior / Visual Studio Code
 
-## Editar AppSettings.json para configurar la cadena de conexión a SQL Server:
+## Clonar el repositorio
 
-"ConnectionStrings": {
-  "DefaultConnection": "Server=localhost;Database=TuBase;User Id=sa;Password=TuPassword;TrustServerCertificate=True;"
-}
+En una terminal (Git Bash, CMD o PowerShell), ejecuta:
 
-
+bash
+git clone https://github.com/LeoCS23/WebAppiMonterrosales.git
 
 ## Ejecutar migraciones de Entity Framework Core
 Para crear la base de datos y las tablas necesarias, ejecuta las migraciones de Entity Framework Core utilizando el siguiente comando en la consola del Administrador de Paquetes:
@@ -52,4 +51,4 @@ PM> Update-Database
 ## Ejecutar la API
 1. Abre el proyecto en Visual Studio o Visual Studio Code.
 2. Restaura los paquetes NuGet.
-3. Ejecuta la aplicación (F5 en Visual Studio o `dotnet run` en la terminal).
+3. Ejecuta la aplicaciÃ³n (F5 en Visual Studio o `dotnet run` en la terminal).
